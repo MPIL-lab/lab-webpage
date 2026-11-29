@@ -397,6 +397,27 @@ h3 {
   object-fit: cover;
 }
 
+.profile-photo-padded {
+  background: #fff;
+  object-fit: contain;
+}
+
+.profile-photo-framed {
+  position: relative;
+  overflow: hidden;
+  background: var(--portrait-background, #fff);
+}
+
+.profile-photo-framed img {
+  position: absolute;
+  top: var(--portrait-top, 0%);
+  left: 50%;
+  width: var(--portrait-width, 100%);
+  max-width: none;
+  height: auto;
+  transform: translateX(-50%);
+}
+
 .columns {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
